@@ -23,7 +23,7 @@ let EventsService = class EventsService {
         this.dataSource = dataSource;
     }
     findAll() {
-        return this.repo.find({ where: { active: true }, order: { event_date: 'DESC' } });
+        return this.repo.find({ where: { event_date: (0, typeorm_2.MoreThanOrEqual)(new Date()) }, order: { event_date: 'ASC' } });
     }
     findAllAdmin() {
         return this.repo.find({ order: { created_at: 'DESC' } });
