@@ -1,6 +1,6 @@
 import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
-import { DataSource, Repository } from 'typeorm';
+import { DataSource, MoreThanOrEqual, Repository } from 'typeorm';
 import { Event } from './event.entity';
 import { CreateEventDto } from './dto/create-event.dto';
 import { UpdateEventDto } from './dto/update-event.dto';
@@ -14,7 +14,7 @@ export class EventsService {
   ) {}
 
   findAll(): Promise<Event[]> {
-    return this.repo.find({ where: { active: true }, order: { event_date: 'DESC' } });
+    return this.repo.find({ where: { event_date: MoreThanOrEqual(new Date()) }, order: { event_date: 'ASC' } });
   }
 
   findAllAdmin(): Promise<Event[]> {
