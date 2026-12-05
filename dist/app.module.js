@@ -16,6 +16,7 @@ const checkout_module_1 = require("./checkout/checkout.module");
 const mail_module_1 = require("./mail/mail.module");
 const config_1 = require("@nestjs/config");
 const user_module_1 = require("./user/user.module");
+const sitemap_module_1 = require("./sitemap/sitemap.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -40,6 +41,7 @@ exports.AppModule = AppModule = __decorate([
             orders_module_1.OrdersModule,
             checkout_module_1.CheckoutModule,
             user_module_1.UserModule,
+            sitemap_module_1.SitemapModule,
         ],
     })
 ], AppModule);

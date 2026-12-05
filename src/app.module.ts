@@ -7,6 +7,7 @@ import { CheckoutModule } from './checkout/checkout.module';
 import { MailModule }     from './mail/mail.module';
 import { ConfigModule } from '@nestjs/config';
 import { UserModule } from './user/user.module';
+import { SitemapModule } from './sitemap/sitemap.module';
 
 @Module({
   imports: [
@@ -28,6 +29,7 @@ import { UserModule } from './user/user.module';
     OrdersModule,
     CheckoutModule,
     UserModule,
+    SitemapModule,
   ],
 })
 export class AppModule {}
