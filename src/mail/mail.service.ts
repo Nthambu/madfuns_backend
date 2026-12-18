@@ -14,7 +14,7 @@ export class MailService {
     if (!apiKey) {
       this.logger.warn('RESEND_API_KEY not set — emails will not be sent');
     }
-    this.resend = new Resend(apiKey ?? '');
+    this.resend = new Resend(apiKey || 're_missing_key');
     this.from = process.env.MAIL_FROM ?? 'tickets@madfuns.co.ke';
     this.logger.log(`MailService ready — from: ${this.from}`);
   }
