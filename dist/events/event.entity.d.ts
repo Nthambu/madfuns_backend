@@ -15,6 +15,7 @@ export declare class Event {
     ticket_types: TicketType[];
     facebook_url: string;
     image_url: string;
+    host: string;
     active: boolean;
     created_at: Date;
     updated_at: Date;

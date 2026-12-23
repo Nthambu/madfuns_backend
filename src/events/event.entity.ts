@@ -42,6 +42,9 @@ export class Event {
   @Column({ length: 500, nullable: true })
   image_url: string;
 
+  @Column({ type: 'varchar', nullable: true })
+  host: string;
+
   @Column({ default: true })
   active: boolean;
 

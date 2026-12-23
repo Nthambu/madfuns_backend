@@ -55,6 +55,10 @@ __decorate([
     __metadata("design:type", String)
 ], Event.prototype, "image_url", void 0);
 __decorate([
+    (0, typeorm_1.Column)({ type: 'varchar', nullable: true }),
+    __metadata("design:type", String)
+], Event.prototype, "host", void 0);
+__decorate([
     (0, typeorm_1.Column)({ default: true }),
     __metadata("design:type", Boolean)
 ], Event.prototype, "active", void 0);
